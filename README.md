@@ -24,3 +24,7 @@ Clone the project and run:
 ```bash
 npm install
 npm run dev
+
+## Live Demo
+
+https://tip-calculator-rho-liard.vercel.app/
